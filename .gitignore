@@ -1,0 +1,17 @@
+# 本地专用文件，不上传
+_preview.html
+_banner_test.html
+make_banner.py
+上传指南.md
+.github/
+assets/gradient-descent*.svg
+assets/pikachu-banner-light.svg
+_cards_check.html
+_probe.html
+make_cards.py
+scripts/
+_pixel_demo.svg
+PIKACHU-SNACK-DESIGN.md
+PIKAVERSE-DESIGN.md
+_vector_pikachu.svg
+make_vector_pikachu.py
